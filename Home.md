@@ -99,42 +99,4 @@ More to be specified...
 
 ***
 
-# Table of Contents (TOC)
-
-* Beginner Topics
-
-* Introduction to Unity3D.
-* Learning the tools.
-  * Unity Editor
-  * Code Editor ^
-
-* Coding with Unity
-  * Languages supported
-  * C# (C-Sharp)
-  
-* Intermediate Topics
-
-* Asynchronous Programming
-  * Coroutines
-
-* Components
-  * MonoBehaviours
-  * Lifecycle
-  * Entity Component System (ECS)
-  * 
-
-* Euler Angles / Quaternions
-
-
-
-* Advanced Topics
-
-* Extend/Customize Unity
-* Shaders
-  * Basics
-  * Tutorial
-  * Next Steps
-
-***
-
 ^: Choose the code editor you prefer. Unity doesn't forces you to use any in particular, but will provide you with Visual Studio as ModoDevelop was deprecated. See more details in this section.
