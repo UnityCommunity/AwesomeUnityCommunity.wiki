@@ -18,7 +18,7 @@ Thank you!
 
 Classified by its difficulty or the order of learning them:
 
-Begginer Topics:
+Beginner Topics:
 
 * How to use the Unity editor.
 * How to code with the code editor you choose when working with Unity.
