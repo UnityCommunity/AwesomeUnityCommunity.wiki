@@ -1,15 +1,23 @@
 1. [Home](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki)
+
 2. [Where to start](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Where-to-start)
+
 3. [Introduction to Unity3D](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Introduction-to-Unity3D)
 
 4. [Beginner Topics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Beginner-Topics)
+
    * [Entitites](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Entitities)
    * [Components](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Components)
+      * [Monobehaviours](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Monobehaviours)
+         * [Lifecycle](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Lifecycle)
+      * [Scriptable Objects](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Scriptable-Objects)
    * [Learning the tools](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Learning-the-tools)
+      * [Unity Editor](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Unity-Editor)
+      * [Code Editor](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Code-Editor)
    * [Coding with Unity3D](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Coding-with-Unity3D)
-   * [Monobehaviours](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Monobehaviours)
+      * [Languages Supported](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Languages-Supported)
+      * [C-Sharp (C#)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/C-Sharp-(C%23))   
    * [Serialization](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Serialization)
-   * [Scriptable Objects](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Scriptable-Objects)
    * [Assets](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Assets)
    * [Special Folders](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Special-Folders)
    * [Importing Assets](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Importing-assets)
@@ -18,9 +26,11 @@
    * [Build your application](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Build-your-application)
 
 5. [Intermediate Topics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Intermediate-Topics)
+
    * [User Interface (UI)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/User-Interface-(UI))
    * [Skins](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Skins)
    * [Asynchronous Programming](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Asynchronous-Programming)
+      * [Coroutines](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Coroutines)
    * [Testing](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Testing)
    * [Version Control Systems (VCS)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Version-Control-Systems-(VCS))
    * [Continuous Integration (CI)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Continuous-Integration-(CI))
@@ -34,7 +44,8 @@
    * [Terrain](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Terrain)
    * [Navigation Mesh](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Navigation-Mesh)   
    * [Shaders](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Shaders)
-   * [Unity ShaderGraph](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Unity-ShaderGraph )   
+      * [Basics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Shaders-Basics)
+      * [Unity ShaderGraph](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Unity-ShaderGraph)   
    * [Rendering Pipeline](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Rendering-Pipeline)
    * [Post Processing Stack](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Post-Processing-Stack)
    * [Lights](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Lights)
@@ -42,6 +53,7 @@
    * [Skyboxes](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Skyboxes)
 
 6. [Advanced Topics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Advanced-Topics)
+
    * [Extend Unity](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Extend-Unity)
    * [Networking](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Networking)
    * [Animation](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Animation)
@@ -50,7 +62,8 @@
    * [Databases](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Databases)
    * [Monetization](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Monetization)
    * [Procedural Generation](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Procedural-Generation)
-   * [Pyshics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Physics)   
+   * [Physics](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Physics)
+      * [Euler Angles (Quaternions)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Euler-Angles-(Quaternions))
    * [Machine Learning](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Machine-Learning)
    * [Artificial Intelligence (AI)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Artificial-Intelligence)
    * [Computer Vision (CV)](https://github.com/UnityCommunity/AwesomeUnityCommunity/wiki/Computer-Vision-(CV))
