@@ -18,7 +18,7 @@ Thank you!
 
 Classified by its difficulty or the order of learning them:
 
-Beginner Topics:
+1. Beginner Topics:
 
 * How to use the Unity editor.
 * How to code with the code editor you choose when working with Unity.
@@ -28,7 +28,7 @@ Beginner Topics:
 * Documentation
 * Questions, questions, questions...
 
-Intermediate Topics:
+2. Intermediate Topics:
 
 * Entity Component System (another way to program your applications searching for efficiency)
 * How to be efficient when using the Unity editor.
@@ -53,7 +53,7 @@ Intermediate Topics:
 * Unity Shadergraph
 * Importing assets
 
-Advanced Topics:
+3. Advanced Topics:
 
 * 3rd Party Tools (appropiate settings and how to use with Unity).
 * Hidden gems when developing with Unity.
@@ -62,13 +62,13 @@ Advanced Topics:
 * Create shaders in Unity (reference to other sources if you want to learn more outside of Unity).
 * How to become a better Unity developer (or just developer).
 
-Offtopic:
+4. Offtopic:
 
-Jobs
-Freelance work
-Inspiration
-Challenges
-Open projects
+* Jobs
+* Freelance work
+* Inspiration
+* Challenges
+* Open projects
 
 # What you need to know 
 
